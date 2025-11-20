@@ -1,0 +1,21 @@
+body{
+    background-color: #011E37;
+}
+.head{
+    font-size: 40px;
+    color: white;
+}
+.sub-head{
+    color:rgb(17, 125, 97);
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+.form-control{
+    height: 50px;
+}
+.pass-container{
+    margin: 10%;
+}
+.icon{
+    cursor: pointer;
+}
